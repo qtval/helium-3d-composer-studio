@@ -30,6 +30,10 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+.hidden {
+  display: none !important;
+}
+
 #scene-canvas {
   position: fixed;
   inset: 0;
@@ -545,11 +549,11 @@ body.projection-mode .studio-drawer {
   background: rgba(10, 8, 26, 0.94);
   border: 1px solid rgba(0, 240, 255, 0.25);
   border-radius: 18px;
-  padding: 22px 24px;
+  padding: 18px 22px 0;
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.7), 0 0 40px rgba(255, 43, 214, 0.14);
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
 }
 
 .setup-header {
@@ -598,8 +602,8 @@ body.projection-mode .studio-drawer {
 .setup-checks {
   display: flex;
   flex-direction: column;
-  gap: 9px;
-  padding: 12px 14px;
+  gap: 6px;
+  padding: 9px 12px;
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid var(--border);
@@ -666,13 +670,13 @@ body.projection-mode .studio-drawer {
 .setup-form {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 9px;
 }
 
 .setup-label {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
   font-size: 12px;
   color: #cbd5e1;
 }
@@ -682,7 +686,7 @@ body.projection-mode .studio-drawer {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid var(--border);
   border-radius: 10px;
-  padding: 9px 12px;
+  padding: 7px 10px;
   color: #ffffff;
   font-family: var(--mono);
   font-size: 12px;
@@ -722,10 +726,15 @@ body.projection-mode .studio-drawer {
 }
 
 .setup-actions {
+  position: sticky;
+  bottom: 0;
   display: flex;
   justify-content: flex-end;
   gap: 10px;
   margin-top: 4px;
+  padding: 12px 0 16px;
+  background: #0a081a;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .setup-checkbox {
